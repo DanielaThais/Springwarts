@@ -26,14 +26,14 @@ desenvolvimento de software e as novidades do mundo tech.
 -   **ChatGPT** --- criação e refinamento de conceitos e prompts.
 -   **Geração de imagens por IA** --- criação da identidade visual e da
     capa do podcast.
+-   **Eleven Labs** --- geração dos áudios do roteiro, com a voz Roberta Smooth and Confident.
+-   **Capcut** --- edição de aúdio.
 -   **GitHub** --- documentação e versionamento dos materiais do
     projeto.
 
 ## 🎧 Ouça o podcast
 
-O áudio do podcast pode ser disponibilizado neste repositório. Depois de adicionar o arquivo MP3 à pasta `audio`, atualize o link abaixo:
-
-[▶️ Ouvir o episódio](audio/episodio-01.mp3)
+[▶️ Ouvir o episódio](audio/)
 
 > **Nota:** o GitHub não oferece suporte confiável a players de áudio incorporados diretamente em arquivos README. Por isso, o link acima abre o arquivo de áudio para reprodução ou download, conforme o navegador.
 
@@ -57,10 +57,55 @@ cores que mistura verde mágico, roxo, vinho e dourado.
 
 ### 🖼️ Capa do podcast
 
-Adicione a imagem final à pasta `assets` com o nome
-`springwarts-cover.png` para exibi-la abaixo:
-
 ![Capa do podcast Springwarts](assets/springwarts-cover.png)
+
+## 🪄 Prompt utilizado para criação do nome do podcast e do episódio
+
+``` text
+Você é um roteirista de podcast, e vamos criar um podcast de tecnologia, focado em fullstack e eu gostaria de uma ajuda sua para criar 5 sugestões de nomes criativos para um podcast de fullstack feito por nerds, e que tenha algum trocadilho nerd no nome.
+
+O podcast vai falar sobre dicas e novidades sobre o mundo do  Java, Spring Boot e Angular e o que está acontecendo no mercado
+
+{REGRAS}
+
+- O nome deve ser enxuto, um nome e um subtítulo
+- O nome tenha algum trocadilho nerd com nomes de franquias conhecidas como harry potter, star wars, senhor dos anéis, ou outra saga como game of thrones, jogos vorazes, etc.
+- O nome deve conter alguma palavra forte que remeta a java, spring boot, angular ou fullstack.
+- Gere um nome para o podcast e separe com hífen do subtítulo
+
+{REGRAS NEGATIVAS}
+
+- Não quero que o título contenha palavras em inglês
+- Não quero que utilize nenhuma das palavras nessa lista: Javascript, programador
+- Não utilize as palavras no nome nem qualquer variação dela (java spring boot ou fulltsack)
+```
+
+## 🪄 Prompt utilizado para gerar o roteiro
+
+``` text
+Você é um roteirista de podcast, e vamos criar um  roteiro de um podcast de tecnologia, focado em desenvolvimento java fullstack cujo o nome é "**Springwarts** - **A Câmara dos Códigos**" e tem foco em Spring Boot/ Angular,  com o público alvo de iniciantes em programação.
+
+o formato do roteiro deve ser\
+&#x20;[INTRODUÇÃO]\
+&#x20;[CURIOSIDADE 1]\
+&#x20;[CURIOSIDADE 2]\
+&#x20;[FINALIZAÇÃO]
+
+{REGRAS}
+
+- no bloco [INTRODUÇÃO] substitua por uma introdução iguais as introduções dos vídeos do canal 'ei nerd', como se fossem escritos pelo Nostalgia do Felipe Castanhari
+- no bloco [CURIOSIDADE 1] substitua por uma curiosidade de programação
+- no bloco [CURIOSIDADE 2] sobre uma ferramenta para avançar os conhecimentos
+- no bloco [FINALIZAÇÃO] substitua por uma despedida cool com o final 'Eu sou **Danilumos** e essa foi horcrux dessa semana!'
+- use termos de fácil explicação
+- O podcast vai ser apresentado somente por uma pessoa, chamada **Danilumos**
+- O podcast deve ser curto
+
+{REGRAS NEGATIVAS}
+
+- Não use muitos termos técnicos
+- Não ultrapasse 5 minutos de duração
+```
 
 ## 🪄 Prompt utilizado para gerar a capa
 
@@ -123,4 +168,4 @@ springwarts/
 
 ------------------------------------------------------------------------
 
-⌨️ Feito com tecnologia, criatividade e um pouco de magia. ✨
+⌨️ Feito com tecnologia, criatividade e um pouco de magia por ![DanielaThais](https://github.com/DanielaThais) ✨
